@@ -93,7 +93,7 @@ https://cdn.mbcbrasil.tv.br/tv3_web/main_stream.m3u8?session=9f7726ee-bcc8-45e4-
 https://stmv.webtvninjas.com.br/rctv/rctv/playlist.m3u8
 #EXTINF:-1 tvg-id="117" tvg-name="Rede Mariana" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9W2jxec54RJcDkKb5lLYfn_UxIXn9jTqoeUWyBVBWlf2Zps53HFarf9B_&s=10" group-title="Variedades",Rede Mariana
 https://stmv2.srvif.com/redemariana/redemariana/playlist.m3u8
-#EXTINF:-1 tvg-id="118" tvg-name="GolMaxx Tv" tvg-logo="https://uplixtv.r98.com.br/uploads/logos/b82fdacf1fbebdd57b1a5287dc6abc3b.png" group-title="Variedades",GolMaxx Tv
+#EXTINF:-1 tvg-id="118" tvg-name="GMT Tv" tvg-logo="https://uplixtv.r98.com.br/uploads/logos/e0d7e59b2f5cc25aafb28dd91b0f373d.png" group-title="Variedades",GMT Tv
 https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w799226122.m3u8
 #EXTINF:-1 tvg-id="90" tvg-name="TV Brasil Oeste" tvg-logo="https://i.imgur.com/noqGfuy.png" group-title="Variedades",TV Brasil Oeste
 https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
@@ -289,7 +289,7 @@ https://srv1.zcast.com.br/maciel1569/maciel1569/playlist.m3u8
 https://v01.taaqui.org/acauatropical/acauatropical/playlist.m3u8
 #EXTINF:-1 tvg-id="254" tvg-name="SBC" tvg-logo="https://sbcgroup.com.br/var/assets/img/media/original/b5718af946f45c79c8c64ee9a3bea167/SBC-EM-800X450-2-.png" group-title="Variedades 2",SBC
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
-#EXTINF:-1 tvg-id="258" tvg-name="BS-TV Online" tvg-logo="https://ibb.co/GvsbCq32" group-title="Variedades 2",BS-TV Online
+#EXTINF:-1 tvg-id="258" tvg-name="BS-TV Online" tvg-logo="https://uplixtv.r98.com.br/uploads/logos/dc28a79ff7b832ddea9e4104711caf5d.png" group-title="Variedades 2",BS-TV Online
 https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8
 #EXTINF:-1 tvg-id="259" tvg-name="Tv Novelas" tvg-logo="https://ibb.co/czKzbLg" group-title="Variedades 2",Tv Novelas
 https://stmv8.samcast.com.br/lucas7869/lucas7869/playlist.m3u8
